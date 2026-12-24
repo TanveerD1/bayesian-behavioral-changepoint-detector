@@ -1,0 +1,4 @@
+true_changepoint_day,detected_changepoint_day,signed_error_days,abs_error_days,reset_prob_r1_at_detected,short_run_mass_at_detected,expected_rl_before,expected_rl_at_detected,status
+26,26,0,0,0.9756,0.9997,24.4,0.98,Matched
+96,96,0,0,0.9606,0.9991,66.63,1.0,Matched
+136,143,7,7,0.009,0.1166,20.47,8.62,Matched

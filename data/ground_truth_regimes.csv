@@ -1,0 +1,5 @@
+regime_id,regime_name,short_name,start_day,end_day,target_mean,target_std,slope_per_day,notes,is_changepoint_start
+0,Onboarding Honeymoon Spike,Honeymoon Spike,1,25,78.0,3.0,-0.06,Elevated initial novelty engagement with moderate day-to-day variance.,False
+1,Stable Habit Plateau,Habit Plateau,26,95,56.0,1.6,0.0,Sustained core habit baseline with tight operational variance.,True
+2,Sudden External Shock Drop,External Shock,96,135,37.0,3.6,0.0,Abrupt step-down shock at Day 96 accompanied by heightened volatility.,True
+3,Gradual Fatigue Decay,Fatigue Decay,136,180,21.0,2.4,-0.45,Progressive disengagement ramp starting at Day 136 toward churn floor.,True
