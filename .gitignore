@@ -1,4 +1,4 @@
-# Python artifacts
+﻿# Python artifacts
 __pycache__/
 *.py[cod]
 *$py.class
@@ -23,3 +23,10 @@ Thumbs.db
 !outputs/
 !outputs/**
 !data/*.csv
+
+# Secrets & local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
