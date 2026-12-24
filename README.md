@@ -1,11 +1,8 @@
 # Bayesian Behavioral Changepoint Detector
 
-[![Live Interactive Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages-34d399?style=for-the-badge)](https://tanveerd1.github.io/bayesian-behavioral-changepoint-detector/)
-[![GitHub Repo](https://img.shields.io/badge/Source_Code-GitHub-111827?style=for-the-badge&logo=github)](https://github.com/TanveerD1/bayesian-behavioral-changepoint-detector)
-[![Python](https://img.shields.io/badge/Python-CPU--Only_NumPy%2FSciPy-38bdf8?style=for-the-badge)](requirements.txt)
+[![Launch Live Interactive Dashboard](https://img.shields.io/badge/Live_Dashboard-Launch_Interactive-0284C7?style=for-the-badge)](https://tanveerd1.github.io/bayesian-behavioral-changepoint-detector/)
 
-- **Live Interactive Dashboard:** https://tanveerd1.github.io/bayesian-behavioral-changepoint-detector/
-- **Repository:** https://github.com/TanveerD1/bayesian-behavioral-changepoint-detector
+**Portfolio Hub:** [tanveerd1.github.io](https://tanveerd1.github.io/) · **Flagship SaaS:** [BehaviorOS](https://github.com/TanveerD1/behavior-os-engine) · **Source:** [github.com/TanveerD1/bayesian-behavioral-changepoint-detector](https://github.com/TanveerD1/bayesian-behavioral-changepoint-detector)
 
 ---
 
